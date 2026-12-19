@@ -1,0 +1,1 @@
+ALTER TABLE public.company_profiles ADD COLUMN IF NOT EXISTS aum numeric, ADD COLUMN IF NOT EXISTS expense_ratio numeric, ADD COLUMN IF NOT EXISTS fund_family text;

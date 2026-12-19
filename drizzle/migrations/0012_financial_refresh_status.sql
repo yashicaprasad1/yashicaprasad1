@@ -1,0 +1,2 @@
+ALTER TABLE public.company_profiles ADD COLUMN financials_status text;
+COMMENT ON COLUMN public.company_profiles.financials_status IS 'Latest annual provider lookup outcome: ready, unavailable, error, or stale; used with financials_checked_at for durable backoff.';

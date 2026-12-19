@@ -1,0 +1,10 @@
+CREATE TABLE public.monthly_candles (symbol text NOT NULL, date date NOT NULL, open numeric NOT NULL, high numeric NOT NULL, low numeric NOT NULL, close numeric NOT NULL, adj_close numeric NOT NULL, volume bigint NOT NULL DEFAULT 0, change_pct numeric, PRIMARY KEY (symbol,date));
+GRANT SELECT ON public.monthly_candles TO anon, authenticated;
+GRANT ALL ON public.monthly_candles TO service_role;
+ALTER TABLE public.monthly_candles ENABLE ROW LEVEL SECURITY;
+CREATE POLICY "Monthly prices are public" ON public.monthly_candles FOR SELECT TO anon, authenticated USING (true);
+CREATE TABLE public.monthly_drawdowns (symbol text PRIMARY KEY, as_of date NOT NULL, episodes jsonb NOT NULL DEFAULT '[]', active_episode jsonb, updated_at timestamptz NOT NULL DEFAULT now());
+GRANT SELECT ON public.monthly_drawdowns TO anon, authenticated;
+GRANT ALL ON public.monthly_drawdowns TO service_role;
+ALTER TABLE public.monthly_drawdowns ENABLE ROW LEVEL SECURITY;
+CREATE POLICY "Monthly drawdowns are public" ON public.monthly_drawdowns FOR SELECT TO anon, authenticated USING (true);

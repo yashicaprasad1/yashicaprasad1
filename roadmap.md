@@ -1,0 +1,44 @@
+# Roadmap
+- [x] Add an explicit option to compare the stocks saved to a watchlist.
+- [x] Initialize comparisons from saved selections, watchlists, or market-cap leaders.
+- [x] Save comparison selections and verify restoration and owner-only access.
+- [x] Add a persistent light/dark switch beside the signed-in user's email.
+- [x] Batch 1: real 10-year NVDA prices stored and shown on NVDA page (5Y/10Y ranges)
+- [x] Load Nasdaq 100 historical daily prices and enable real asset charts.
+- [x] Show all Nasdaq 100 constituents in the renamed market tab.
+- [x] Load DOW30 daily price history and add its separate market tab.
+- [x] Load S&P 500 daily, monthly and company history and add its separate market tab.
+- [x] Paginate market lists in groups of 25 and verify navigation.
+- [x] Compare selected stocks using stored fundamentals and real performance charts.
+- [x] Show returns for every comparison period and verify selection and range changes.
+- [x] Populate and display stored company fundamentals and candle-based returns.
+- [x] Enable batched weekday updates for all index stocks and fundamentals.
+- [x] Verify ingestion, current details, and schedule coverage.
+- [x] Phase 1: store monthly history and EoM drawdown summaries for index stocks and the starter ETF batch.
+- [x] Phase 1: show the monthly heatmap and daily-window underwater panel; verify real-data views.
+- [x] Add 5D/2Y/3Y chart ranges, financial date formats, and current-month returns.
+- [x] Add top monthly Win Rate, Up / Down, and Avg Return summary rows with completed-history statistics.
+- [x] Load all US ETFs over $10B (prices, monthly bars, fund details, CAGR) with scheduled updates.
+- [x] Load mutual funds over $10B, one primary share class per fund, with scheduled updates.
+- [x] Phase 2: weekly rolling CAGR and permanent calendar-year/YTD returns.
+- [x] Order asset-page annual returns YTD first, newest years next, wrapping to fit the page.
+- [ ] Phase 3: ETF and fund comparison metrics.
+- [x] Phase 4: categorized news page (Yours, Earnings, sector tabs).
+- [x] Add categorized video feeds with inline playback on News and asset pages.
+- [ ] Phase 4 (later): categorized watchlist.
+
+- [x] Expand media categories with Macro, missing sectors, Crypto and All; videos first everywhere.
+- [x] Add selected-stock articles and videos to Compare; verify feeds, filtering and mobile layout.
+- [x] Remember News category/format, asset chart range and asset/Compare media formats with explicit-link priority.
+- [x] Move All after Yours, remove News provider subtitles, and verify the compact layout and returning visits.
+
+- [x] Restore video feeds with channel-page fallback, durable last-good listings, shared failure/retry display and /videos redirect; verify all media views.
+- [x] Build sign-in-only investingUS paper trading with $100,000 virtual cash, market/limit/stop-loss orders, holdings, order history, reset, and asset-page trade entry; verify order execution and owner access.
+
+- [x] Add annual financials storage and on-demand Yahoo loading.
+- [x] Add three authenticated Dow 30 financials batches of ten; populate all 30 companies with four annual reports each.
+- [x] Show annual SVG Sankey and annual/current ratios on stock pages; verify data, year selection, losses, incomplete bank statements, and phone layout.
+- [x] Batch 1: Google-only sign-in, home subtitle and header, Buy/Sell on rows, live prices for visible rows, clickable sorting, no scroll jump on tabs and pages.
+- [x] Add global header asset search, remove investingUS navigation links, and add the asset-page Buy action and dollar plus percentage price changes.
+- [ ] Batch 2 (waits for the owner's go-ahead): asset page stock logo before the company name, and Key Statistics & Valuation panel (day range, 52-week range, P/E, revenue, dividend, last/next earnings, fair value).
+- [ ] Batch 3 (waits for the owner's go-ahead): remove remaining visible Lovable references (site meta tags, README, badge) and custom domain.
